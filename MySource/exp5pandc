@@ -1,0 +1,23 @@
+#include<reg51.h>
+sbit LED = P1^0;
+void delay();
+void main()
+{
+ while(1)
+ {
+  LED = 0;
+  delay();
+  LED = 1;
+  delay();
+ }
+}
+void delay()
+{
+ int i, j;
+ for(i=0;i<10;i++)
+ {
+  for(j=0;j<10;j++)
+  {
+  }
+ }
+}

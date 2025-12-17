@@ -1,0 +1,33 @@
+
+org 1000H
+
+Mov SI, 4000H
+Mov cx, 5
+Mov BX, 0
+Mov AX, 0
+L1:
+Mov AL, [SI+1]
+SHR AL, 1
+JC NEGATIVE
+
+INC BX
+JMP CONTINUE
+NEGATIVE:
+INC DX
+
+CONTINUE:
+INC SI
+LOOP L1
+
+
+HLT
+END
+
+
+
+
+
+
+
+
+; [SOURCE]: C:\emu8086\MySource\mycodeWEEK2.asm
